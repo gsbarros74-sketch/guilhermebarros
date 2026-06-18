@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guilherme Simões de Barros | Advocacia Empresarial</title>
+    <style>
+        /* Estilos Gerais */
+        :root {
+            --primary-color: #1A2530; /* Azul escuro sóbrio */
+            --secondary-color: #34495E;
+            --accent-color: #85929E;
+            --light-bg: #F8F9F9;
+            --text-color: #2C3E50;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+        }
+
+        body {
+            color: var(--text-color);
+            line-height: 1.6;
+            background-color: var(--light-bg);
+        }
+
+        /* Cabeçalho e Navegação */
+        header {
+            background-color: var(--primary-color);
+            color: white;
+            padding: 1.5rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        nav {
+            max-width: 1100px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 20px;
+        }
+
+        nav h1 {
+            font-size: 1.2rem;
+            font-weight: 400;
+            letter-spacing: 1px;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 20px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: var(--accent-color);
+        }
+
+        /* Seção Hero (Apresentação Principal) */
+        .hero {
+            display: flex;
+            align-items: center;
+            max-width: 1100px;
+            margin: 4rem auto;
+            padding: 0 20px;
+            gap: 40px;
+        }
+
+        .hero-text {
+            flex: 1;
+        }
+
+        .hero-text h2 {
+            font-size: 2.5rem;
+            color: var(--primary-color);
+            margin-bottom: 10px;
+        }
+
+        .hero-text h3 {
+            font-size: 1.2rem;
+            color: var(--secondary-color);
+            font-weight: 400;
+            margin-bottom: 20px;
+        }
+
+        .hero-text p {
+            margin-bottom: 20px;
+            text-align: justify;
+        }
+
+        .hero-image {
+            flex: 1;
+            text-align: center;
+        }
+
+        .hero-image img {
+            max-width: 100%;
+            border-radius: 8px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+
+        /* Seção de Competências e Trajetória */
+        .section-container {
+            background-color: white;
+            padding: 4rem 20px;
+        }
+
+        .content-wrapper {
+            max-width: 1100px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+        }
+
+        h4 {
+            font-size: 1.5rem;
+            color: var(--primary-color);
+            margin-bottom: 20px;
+            border-bottom: 2px solid var(--accent-color);
+            padding-bottom: 5px;
+            display: inline-block;
+        }
+
+        .competencies ul, .history ul {
+            list-style-type: none;
+        }
+
+        .competencies li, .history li {
+            margin-bottom: 15px;
+            position: relative;
+            padding-left: 20px;
+        }
+
+        .competencies li::before, .history li::before {
+            content: "▪";
+            color: var(--primary-color);
+            position: absolute;
+            left: 0;
+            top: 0;
+            font-size: 1.2rem;
+        }
+
+        /* Imagem Secundária (Câmara) */
+        .secondary-image-section {
+            max-width: 1100px;
+            margin: 4rem auto;
+            text-align: center;
+            padding: 0 20px;
+        }
+
+        .secondary-image-section img {
+            max-width: 60%;
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        /* Rodapé / Contato */
+        footer {
+            background-color: var(--primary-color);
+            color: white;
+            text-align: center;
+            padding: 3rem 20px;
+            margin-top: 2rem;
+        }
+
+        .contact-info {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .contact-info h4 {
+            color: white;
+            border-bottom-color: var(--secondary-color);
+        }
+
+        .contact-info p {
+            margin: 10px 0;
+            font-size: 1.1rem;
+        }
+
+        /* Responsividade */
+        @media (max-width: 768px) {
+            .hero, .content-wrapper {
+                flex-direction: column;
+                grid-template-columns: 1fr;
+            }
+            .secondary-image-section img {
+                max-width: 100%;
+            }
+            nav {
+                flex-direction: column;
+                gap: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <h1>GUILHERME SIMÕES DE BARROS</h1>
+            <ul>
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#atuacao">Atuação</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="sobre" class="hero">
+        <div class="hero-text">
+            <h2>Guilherme Simões de Barros</h2>
+            <h3>Advogado | Direito Empresarial</h3>
+            <p>Com uma atuação consolidada na advocacia corporativa, dedico-me a oferecer segurança jurídica e soluções estratégicas para o desenvolvimento de negócios. Minha prática é pautada pela excelência técnica, ética e proximidade com a realidade do mercado empresarial.</p>
+            <p>Residente em Blumenau e profundamente conectado ao ecossistema produtivo local, busco aliar a tradição da prática jurídica à inovação necessária para os desafios contemporâneos das empresas.</p>
+        </div>
+        <div class="hero-image">
+            <img src="GSB foto HSA.avif" alt="Guilherme Simões de Barros no escritório">
+        </div>
+    </section>
+
+    <section id="atuacao" class="section-container">
+        <div class="content-wrapper">
+            <div class="competencies">
+                <h4>Competências Profissionais</h4>
+                <ul>
+                    <li><strong>Direito Empresarial:</strong> Consultoria e contencioso focado na proteção e estruturação de sociedades empresárias.</li>
+                    <li><strong>Direito do Consumidor para Empresas:</strong> Defesa estruturada de fornecedores, mitigação de riscos e adequação de práticas comerciais.</li>
+                    <li><strong>Inovação e Tecnologia:</strong> Integração de soluções tecnológicas e inteligência artificial para otimização de rotinas jurídicas e processos operacionais.</li>
+                </ul>
+            </div>
+
+            <div class="history">
+                <h4>Trajetória e Formação</h4>
+                <ul>
+                    <li><strong>Sócio:</strong> Escritório Hess & Arend Advogados.</li>
+                    <li><strong>Formação:</strong> Pós-graduado em Direito Empresarial.</li>
+                    <li><strong>Atuação Institucional:</strong> Vice-coordenador do Centro de Inovação da Associação Empresarial de Blumenau (ACIB).</li>
+                    <li><strong>Reconhecimento:</strong> Cidadão Blumenauense, outorgado pela Câmara Municipal (Decreto Legislativo Nº 1.430/2024).</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section class="secondary-image-section">
+        <img src="GSB camara.jpg" alt="Guilherme Simões de Barros na Câmara Municipal">
+    </section>
+
+    <footer id="contato">
+        <div class="contact-info">
+            <h4>Contato e Localização</h4>
+            <p>Rua XV de Novembro, 1480, 9º andar</p>
+            <p>Centro Empresarial Dudalina, Centro, Blumenau/SC - CEP: 89010-918</p>
+            <p>Telefone: <strong>+55 47 3321-0000</strong></p>
+            <p style="margin-top: 30px; font-size: 0.8rem; color: var(--accent-color);">
+                © 2026 Guilherme Simões de Barros. Todos os direitos reservados.
+            </p>
+        </div>
+    </footer>
+
+</body>
+</html>
